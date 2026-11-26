@@ -66,11 +66,6 @@ app.Use((HttpContext context, RequestDelegate next) =>
     }
 });
 
-
-
-
-
-
 app.MapControllers();
 
 app.Run();
