@@ -46,3 +46,6 @@ namespace Step5.Extensions
 
 //one extension method for string or somthin class or antying
 // if you are having notes proper - revision is just 2-5 mins - code example
+
+
+// How we will see the Logs in Cloud

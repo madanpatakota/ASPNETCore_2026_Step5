@@ -22,6 +22,7 @@ namespace Step5.Middleware
         public async Task InvokeAsync(HttpContext context)
         {
             string? userName = context.Request.Headers["UserName"];
+            
             Console.WriteLine(userName);
 
             //if (userName == null)
@@ -34,3 +35,9 @@ namespace Step5.Middleware
 
     }
 }
+
+
+
+//how to register your project into the cloud 
+//how to check the services 
+//how to montior logs 
