@@ -20,11 +20,16 @@ namespace Step5.Extensions
 
 
 
+
+//john  -->  "J"
+// what is the type and what is the return type
+//String retun char
+
 //    public static class StringExtension
 //    {
 //        public static char GetFirstLetter(this string str)
 //        {
-//            char c = str[0];
+//            char c = str[0].touppercase();
 //            return c;
 //        }
 //    }
