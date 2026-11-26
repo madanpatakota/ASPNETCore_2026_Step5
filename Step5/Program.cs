@@ -5,18 +5,14 @@ using Step5.Services;
 var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddControllers();
-builder.Services.AddScoped<IUserService, UserService>();
+
+builder.Services.DIExtensions();
 
 var app = builder.Build();
+
 app.UseHttpsRedirection();
 
-//app.UseMiddleware<LoggingMiddleware>();
-//app.UseMiddleware<AuthenticationMiddleware>();
-//app.UseMiddleware<AutherizationMiddleware>();
-
 app.UseCustomMiddeware();
-
-//app.usemi
 
 app.MapControllers();
 
